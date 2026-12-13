@@ -1,0 +1,46 @@
+VisionIndex
+Copyright 2026 Graysen Wargo
+
+This product includes software developed by third parties under
+permissive open-source licenses:
+
+Docling (document processing framework)
+  Copyright (c) 2024 International Business Machines
+  Licensed under MIT License
+  https://github.com/docling-project/docling
+
+docling-core (document types and schemas)
+  Copyright (c) 2024 International Business Machines
+  Licensed under MIT License
+  https://github.com/docling-project/docling-core
+
+Granite-Docling-258M (vision extraction model)
+  Copyright IBM Research
+  Licensed under Apache License 2.0
+  https://huggingface.co/ibm-granite/granite-docling-258M
+
+PageIndex (tree navigation logic inspired by)
+  Copyright VectifyAI
+  Licensed under MIT License
+  https://github.com/VectifyAI/PageIndex
+
+Gemma 4 (default reasoning model)
+  Copyright Google DeepMind
+  Licensed under Apache License 2.0
+  https://github.com/google-deepmind/gemma
+
+Ollama (local model serving)
+  Copyright Ollama
+  Licensed under MIT License
+  https://github.com/ollama/ollama
+
+ColPali / ColSmol (optional visual retrieval)
+  Copyright Illuin Technology
+  Licensed under Apache License 2.0
+  https://github.com/illuin-tech/colpali
+
+pypdfium2 (PDF rendering)
+  Copyright pypdfium2-team
+  Licensed under Apache License 2.0 OR BSD-3-Clause
+  Based on Google PDFium (BSD-style license)
+  https://github.com/pypdfium2-team/pypdfium2
